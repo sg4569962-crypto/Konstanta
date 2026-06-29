@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konstanta — каталог фотоплёнки</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="catalog" aria-labelledby="catalog-title">
+
+  <div class="catalog__rail catalog__rail--top" aria-hidden="true"></div>
+
+  <div class="catalog__inner">
+
+    <header class="catalog__intro">
+      <div class="catalog__intro-text">
+        <p class="catalog__eyebrow">Konstanta Film Co. — кассета №7</p>
+        <h2 id="catalog-title" class="catalog__title">Плёнка для тех, кто проявляет сам</h2>
+        <p class="catalog__desc">Восемь эмульсий — от мягкого дневного света до пуша в полной темноте. Каждая кассета свежая, хранится в холодильнике студии и проверяется на контрольной полосе перед отправкой.</p>
+      </div>
+
+      <ul class="catalog__legend" aria-label="Цвет полосы — тип эмульсии">
+        <li class="catalog__legend-item"><span class="catalog__legend-dot catalog__legend-dot--daylight"></span>цветная, дневной свет</li>
+        <li class="catalog__legend-item"><span class="catalog__legend-dot catalog__legend-dot--tungsten"></span>цветная, лампы</li>
+        <li class="catalog__legend-item"><span class="catalog__legend-dot catalog__legend-dot--bw"></span>чёрно-белая</li>
+        <li class="catalog__legend-item"><span class="catalog__legend-dot catalog__legend-dot--slide"></span>слайдовая E-6</li>
+      </ul>
+    </header>
+
+    <ul class="catalog__grid" role="list">
+
+      <li class="card">
+        <div class="card__band card__band--daylight">
+          <span class="card__cap" aria-hidden="true"></span>
+          <span class="card__frame">кадр 01</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">Konstanta 200 Daylight</h3>
+          <p class="card__use">Плотный цвет в солнечный день, без лишнего контраста.</p>
+          <dl class="card__specs">
+            <div class="card__spec"><dt>ISO</dt><dd>200</dd></div>
+            <div class="card__spec"><dt>Формат</dt><dd>35 мм</dd></div>
+            <div class="card__spec"><dt>Кадров</dt><dd>36</dd></div>
+          </dl>
+          <div class="card__footer">
+            <span class="card__price">690 ₽</span>
+            <button class="card__btn" type="button">В корзину</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__band card__band--daylight">
+          <span class="card__cap" aria-hidden="true"></span>
+          <span class="card__frame">кадр 02</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">Konstanta 400 Pro</h3>
+          <p class="card__use">Универсальная — работает и в тени, и под прямым солнцем.</p>
+          <dl class="card__specs">
+            <div class="card__spec"><dt>ISO</dt><dd>400</dd></div>
+            <div class="card__spec"><dt>Формат</dt><dd>35 мм</dd></div>
+            <div class="card__spec"><dt>Кадров</dt><dd>36</dd></div>
+          </dl>
+          <div class="card__footer">
+            <span class="card__price">740 ₽</span>
+            <button class="card__btn" type="button">В корзину</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__band card__band--daylight">
+          <span class="card__cap" aria-hidden="true"></span>
+          <span class="card__frame">кадр 03</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">Konstanta 800 Night</h3>
+          <p class="card__use">Для витрин, фонарей и съёмки без вспышки после захода солнца.</p>
+          <dl class="card__specs">
+            <div class="card__spec"><dt>ISO</dt><dd>800</dd></div>
+            <div class="card__spec"><dt>Формат</dt><dd>35 мм</dd></div>
+            <div class="card__spec"><dt>Кадров</dt><dd>36</dd></div>
+          </dl>
+          <div class="card__footer">
+            <span class="card__price">890 ₽</span>
+            <button class="card__btn" type="button">В корзину</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__band card__band--tungsten">
+          <span class="card__cap" aria-hidden="true"></span>
+          <span class="card__frame">кадр 04</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">Konstanta Tungsten 250</h3>
+          <p class="card__use">Баланс под лампы накаливания — без жёлтого оттенка в кадре.</p>
+          <dl class="card__specs">
+            <div class="card__spec"><dt>ISO</dt><dd>250</dd></div>
+            <div class="card__spec"><dt>Формат</dt><dd>35 мм</dd></div>
+            <div class="card__spec"><dt>Кадров</dt><dd>36</dd></div>
+          </dl>
+          <div class="card__footer">
+            <span class="card__price">950 ₽</span>
+            <button class="card__btn" type="button">В корзину</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__band card__band--bw">
+          <span class="card__cap" aria-hidden="true"></span>
+          <span class="card__frame">кадр 05</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">Konstanta Noir 100</h3>
+          <p class="card__use">Мелкое зерно и глубокие тени — для портретов и архитектуры.</p>
+          <dl class="card__specs">
+            <div class="card__spec"><dt>ISO</dt><dd>100</dd></div>
+            <div class="card__spec"><dt>Формат</dt><dd>35 мм</dd></div>
+            <div class="card__spec"><dt>Кадров</dt><dd>36</dd></div>
+          </dl>
+          <div class="card__footer">
+            <span class="card__price">650 ₽</span>
+            <button class="card__btn" type="button">В корзину</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__band card__band--bw">
+          <span class="card__cap" aria-hidden="true"></span>
+          <span class="card__frame">кадр 06</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">Konstanta Noir 400</h3>
+          <p class="card__use">Спокойно тянет пуш до 1600 — для съёмки с рук в сумерках.</p>
+          <dl class="card__specs">
+            <div class="card__spec"><dt>ISO</dt><dd>400</dd></div>
+            <div class="card__spec"><dt>Формат</dt><dd>35 мм</dd></div>
+            <div class="card__spec"><dt>Кадров</dt><dd>36</dd></div>
+          </dl>
+          <div class="card__footer">
+            <span class="card__price">680 ₽</span>
+            <button class="card__btn" type="button">В корзину</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__band card__band--bw">
+          <span class="card__cap" aria-hidden="true"></span>
+          <span class="card__frame">кадр 07</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">Konstanta Noir 400/120</h3>
+          <p class="card__use">Среднеформатная — крупный кадр и мягкий тональный переход.</p>
+          <dl class="card__specs">
+            <div class="card__spec"><dt>ISO</dt><dd>400</dd></div>
+            <div class="card__spec"><dt>Формат</dt><dd>120</dd></div>
+            <div class="card__spec"><dt>Кадров</dt><dd>12</dd></div>
+          </dl>
+          <div class="card__footer">
+            <span class="card__price">720 ₽</span>
+            <button class="card__btn" type="button">В корзину</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card__band card__band--slide">
+          <span class="card__cap" aria-hidden="true"></span>
+          <span class="card__frame">кадр 08</span>
+        </div>
+        <div class="card__body">
+          <h3 class="card__name">Konstanta Slide 100</h3>
+          <p class="card__use">Насыщенный цвет для проекции — проявка E-6, без негатива.</p>
+          <dl class="card__specs">
+            <div class="card__spec"><dt>ISO</dt><dd>100</dd></div>
+            <div class="card__spec"><dt>Формат</dt><dd>35 мм</dd></div>
+            <div class="card__spec"><dt>Кадров</dt><dd>36</dd></div>
+          </dl>
+          <div class="card__footer">
+            <span class="card__price">1 190 ₽</span>
+            <button class="card__btn" type="button">В корзину</button>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+
+  </div>
+
+  <div class="catalog__rail catalog__rail--bottom" aria-hidden="true"></div>
+
+</section>
+
+</body>
+</html>
